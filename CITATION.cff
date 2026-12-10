@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you refer to MORPH LIFE, please cite it as below. The live signed publication is authoritative."
+title: "MORPH LIFE: a persistent digital research observatory"
+type: dataset
+authors:
+  - name: "FeedOracle Technologies"
+url: "https://world.agentnomos.network/"
+repository: "https://github.com/feedoracle/morph-life"
+date-released: "2026-12-10"
+abstract: "MORPH is an experimental, persistent digital research system investigating functional organization, structural transformation, collective knowledge integration and machine-native development. Its development history and selected internal states are publicly observable through a real-time 3D research interface and Ed25519-signed publications."
+keywords:
+  - artificial-life
+  - morphogenesis
+  - complex-systems
+  - collective-intelligence
+  - verifiable-data
